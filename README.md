@@ -1,7 +1,6 @@
-text
 <div align="center">
 
-<img src="reigo.svg" alt="Reigo logo" width="160">
+<img src="reigo.svg" alt="logo" width="160">
 
 # Reigo
 
