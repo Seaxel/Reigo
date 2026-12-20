@@ -1,0 +1,25 @@
+{
+    name: ["Reigo", ".rg", ".reigo"]
+    hide: false
+    styles: [
+        "keyword",  #C70808, #CC7832
+        "operator", #6EE7EE, #BBB529
+        "string",   #499708, #6A8759
+        "comment",  #9C938A, #808080
+        "number",   #267F99, #6897BB
+        "function", #1E6F94, #FFCB6B
+        "label",    #1E6F94, #FFCB6B
+        "register", #808000, #A9B7C6
+    ]
+    comment: {startsWith: ";"}
+    contains: [
+        {match: /;.*/, 0: "comment"}
+        {builtin: #JAVA_DOUBLE_QUOTED_STRING#}
+        {match: /\b(def|end|include|call|jmp|jz|jnz|jc|ret|ld|st|asm|label|syscall|in|out|sti|cli)\b/, 0: "keyword"}
+        {match: /(<-|->|>|<|<<|>>|\+|-|\*|\/|and|or|xor|not|@|!)/, 0: "operator"}
+        {match: /\b\d+\b/, 0: "number"}
+        {match: /^[a-zA-Z_][a-zA-Z0-9_]*:/, 0: "label"}
+        {match: /\{[^}]*\}/, 0: "string"}
+        {match: /\b(rax|rbx|rcx|rdx|rsi|rdi|rsp|rbp|eax|ebx|ecx|edx|esi|edi|esp|ebp|x0|x1|x2|x3|x4|x5|x6|x7|sp|lr|pc)\b/, 0: "register"}
+    ]
+}
