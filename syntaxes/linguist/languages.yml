@@ -1,0 +1,9 @@
+Reigo:
+  type: programming
+  color: "#2E8B57"
+  extensions:
+    - ".rg"
+    - ".reigo"
+  tm_scope: source.reigo
+  ace_mode: assembly_x86
+  language_id: 999999
